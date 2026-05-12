@@ -1,0 +1,5 @@
+C:/DEV/test1/build/CMakeFiles/Arithmetic.dir
+C:/DEV/test1/build/CMakeFiles/ArithmeticTest.dir
+C:/DEV/test1/build/CMakeFiles/test.dir
+C:/DEV/test1/build/CMakeFiles/edit_cache.dir
+C:/DEV/test1/build/CMakeFiles/rebuild_cache.dir
